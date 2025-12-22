@@ -1,0 +1,61 @@
+body {
+  font-family: Arial, sans-serif;
+  text-align: center;
+}
+
+h1 {
+  color: #8B0000; /* Hex ფერი */
+}
+
+p {
+  color: rgb(120, 70, 40); 
+  width: 80%;
+  margin: 20px auto;
+}
+
+img {
+  border: 2px solid black;
+  border-radius: 10%;
+  margin: 20px 0;
+}
+
+.big-image {
+  width: 800px;
+  height: 600px;
+  object-fit: cover;
+}
+
+table {
+  border-collapse: collapse;
+  margin: 30px auto;
+  width: 60%;
+}
+
+th {
+  background-color: #d4a373;
+  border: 2px dashed #6b4f4f;
+  padding: 10px;
+}
+
+td {
+  background-color: #faedcd;
+  border: 2px dashed #9c6644;
+  padding: 10px;
+}
+
+.gallery {
+  display: flex;
+  justify-content: center;
+  gap: 15px;
+  margin-top: 30px;
+}
+
+.nav-button {
+  margin-top: 20px;
+  padding: 10px 20px;
+  background-color: #7c5a5a;
+  color: #801818;
+  border: none;
+  border-radius: 5px;
+  text-decoration: none;
+}
