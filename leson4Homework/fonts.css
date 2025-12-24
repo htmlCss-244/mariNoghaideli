@@ -1,0 +1,76 @@
+@font-face {
+    font-family: "dm-giorgi-khorguashvili";
+    src: url(dm-giorgi-khorguashvili.ttf);
+}
+
+@font-face {
+    font-family: "unicode";
+    src: url(3d_unicode.ttf);
+}
+
+/* საერთო სტილები */
+body {
+    margin: 0;
+    background-color: #fff6f1;
+}
+
+/* ზედა ნაწილი */
+header {
+    
+    color: rgb(195, 45, 45);
+    text-align: center;
+    padding: 20px;
+    font-family: "unicode";
+}
+
+header h1 {
+  font-family:"dm-giorgi-khorguashvili" ;
+}
+
+/* სამი თანაბარი ნაწილი */
+.main {
+    display: flex;
+    height: calc(100vh - 80px);
+}
+
+.left, .center, .right {
+    width: 33.33%;
+    padding: 20px;
+    box-sizing: border-box;
+    font-family: "unicode";
+    border-radius: 10px;
+}
+.right img {
+ border-radius: 20px;
+}
+
+/* შუა ნაწილი */
+.center {
+    text-align: center;
+    font-family: "unicode";
+
+}
+
+.center img {
+    display: block;
+    margin: 20px auto;
+    border-radius: 20px;
+}
+
+/* input და submit ღილაკი */
+input[type="text"] {
+    margin: 10px;
+    padding: 10px;
+    border-radius: 10px;
+    font-family: "unicode";
+}
+
+input[type="submit"] {
+    display: block;
+    margin: 10px auto;
+    padding: 15px;
+    background-color: rgb(234, 119, 5);
+    border-radius: 10px;
+    cursor: pointer;
+    font-family: "unicode";
+}
