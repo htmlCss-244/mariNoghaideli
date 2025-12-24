@@ -1,0 +1,62 @@
+body {
+    background-color: rgb(240, 251, 251);
+}
+
+h1 {
+    color: #006b20;
+    text-align: center;
+}
+
+p {
+    color: rgb(120, 72, 0); 
+    text-align: center;
+    width: 70%;
+    margin: auto;
+}
+
+.mid-img {
+    display: block;
+    margin: 20px auto;
+    border: 3px solid #333;
+    border-radius: 15%;
+    width: 300px;
+}
+
+.bottom-img {
+    display: block;
+    margin: 30px auto;
+    width: 800px;
+    height: 600px;
+}
+
+.link-box {
+    text-align: center;
+    margin-top: 20px;
+}
+.rating-box {
+    text-align: center;
+    margin-top: 20px;
+}
+
+/* input და ღილაკი გვერდიგვერდ */
+.rating-box input,
+.rating-box .send-btn {
+    display: inline-block;
+    vertical-align: middle;
+    padding: 8px 12px;
+    font-size: 16px;
+}
+
+/* Send ღილაკი */
+.send-btn {
+    background-color: #ff4d4d;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    margin-left: 10px;
+}
+
+.send-btn:hover {
+    background-color: #e60000;
+}
