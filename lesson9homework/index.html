@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="ka">
+<head>
+    <meta charset="UTF-8">
+    <title>Sample Webpage</title>
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+        }
+
+        /* ===== HEADER ===== */
+        header {
+            background: linear-gradient(to right, #ffffff, #e6f0ff);
+            padding: 15px 40px;
+        }
+
+        .header-top {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+        }
+
+        .logo {
+            font-size: 24px;
+            font-weight: bold;
+            color: rgb(252, 165, 4);
+        }
+
+        nav ul {
+            list-style: none;
+            display: flex;
+            gap: 15px;
+            padding: 0;
+            margin: 0;
+        }
+
+        nav ul li a {
+            text-decoration: none;
+            padding: 10px 18px;
+            background-color: #ffb20d;
+            color: white;
+            border-radius: 20px; 
+            transition: 0.3s;
+        }
+
+        nav ul li a:hover {
+            background-color:#805700;
+        }
+
+        .marquee {
+            margin-top: 15px;
+            overflow: hidden;
+            white-space: nowrap;
+        }
+
+        .marquee span {
+            display: inline-block;
+            animation: run 10s linear infinite;
+            font-weight: bold;
+        }
+
+        @keyframes run {
+            from {
+                transform: translateX(100%);
+            }
+            to {
+                transform: translateX(-100%);
+            }
+        }
+
+        .hero {
+            background: linear-gradient(#f9d976, #f39f86);
+            text-align: center;
+            padding: 80px 20px;
+        }
+
+        main {
+            padding: 40px;
+        }
+
+        section {
+            margin-bottom: 30px;
+        }
+
+        article {
+            background-color: #f2f2f2;
+            padding: 20px;
+            border-radius: 10px;
+        }
+
+        aside {
+            background-color: #e8e8e8;
+            padding: 20px;
+            margin: 20px;
+        }
+       
+        footer {
+            background-color: #333;
+            color: white;
+            text-align: center;
+            padding: 15px;
+        }
+    </style>
+</head>
+
+<body>
+
+<header>    
+    <div class="header-top">
+        <div class="logo">My Website</div>
+
+        <nav>
+            <ul>
+                <li><a href="index.html">HOME</a></li>
+                <li><a href="about.html">ABOUT US</a></li>
+                <li><a href="#">PRODUCTS</a></li>
+                <li><a href="#">CONTACT</a></li>
+            </ul>
+        </nav>
+    </div>
+
+    <div class="marquee">
+        <span>კეთილი იყოს თქვენი მობრძანება ჩვენს ვებსაიტზე!</span>
+    </div>
+</header>
+
+<div class="hero">
+    <h2>A Basic Web Design course</h2>
+    <p>Learn HTML & CSS</p>
+</div>
+
+<main>
+    <section>
+        <h2>მთავარი კონტენტი</h2>
+        <article>
+            <p>
+                ეს არის მთავარი ინფორმაცია, რომელიც პირველ რიგში უნდა დაინახოს მომხმარებელმა.
+            </p>
+        </article>
+    </section>
+
+    <section>
+        <h2>ჩვენი სერვისები</h2>
+        <article>
+            <p>
+                ვებ დიზაინი, ვებ დეველოპმენტი, HTML და CSS სწავლება.
+            </p>
+        </article>
+    </section>
+</main>
+
+<aside>
+    <h3>დამატებითი ინფორმაცია</h3>
+    <p>
+        ეს კონტენტი არ არის მთავარი, მაგრამ შეიძლება იყოს საინტერესო მომხმარებლისთვის.
+    </p>
+</aside>
+
+<footer>
+    <p>© 2026 MyWebsite</p>
+</footer>
+
+</body>
+</html>
+ 
