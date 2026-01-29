@@ -1,0 +1,48 @@
+@font-face {
+  font-family: "arial";
+  src: url(./bpg_arial_2009.ttf);
+}
+#updateBtn {
+  padding: 10px 15px;
+  cursor: pointer;
+  background-color: #f5a1d2;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  font-size: 16px;
+  transition: background-color 0.3s;
+  font-family: "arial";
+}
+#updateBtn:hover {
+  background-color: #ff62d8;
+}
+#updateBtn.spin {
+  animation: spin 1s linear;
+}
+
+@keyframes spin {
+  0% {
+    transform: rotate(0deg);
+  }
+  100% {
+    transform: rotate(360deg);
+  }
+}
+#extraInfo {
+  margin-top: 15px;
+  font-weight: bold;
+}
+
+#linkContainer a {
+  display: inline-block;
+  margin-top: 10px;
+  color: blue;
+  text-decoration: underline;
+}
+#linkContainer a:hover {
+  color: darkblue;
+}
+
+h1 {
+  font-family: "arial";
+}/*# sourceMappingURL=style.css.map */
