@@ -1,0 +1,218 @@
+@font-face {
+    font-family: "integralcf";
+    src: url(Fontspring-DEMO-integralcf-bold.otf);
+}
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    background: #f6f6f6;
+}
+
+/* HEADER */
+.header {
+    display: flex;
+    align-items: center;
+    gap: 30px;
+    padding: 20px 60px;
+    background: white;
+}
+
+.logo {
+    font-weight: bold;
+    font-size: 24px;
+    font-family: "integralcf";
+}
+
+.header nav a {
+    margin-right: 15px;
+    text-decoration: none;
+    color: black;
+    position: relative;
+}
+
+.header nav a:hover {
+    color: #555;
+}
+
+.header input {
+    margin-left: auto;
+    padding: 10px;
+    border-radius: 20px;
+    border: 1px solid #ccc;
+}
+
+/* BREADCRUMB */
+.breadcrumb {
+    padding: 20px 60px;
+    color: gray;
+}
+
+/* CART */
+.cart {
+    display: flex;
+    gap: 30px;
+    padding: 20px 60px;
+}
+
+.cart-items {
+    background: white;
+    padding: 20px;
+    width: 65%;
+    border-radius: 10px;
+}
+
+.item {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    padding: 15px 0;
+    border-bottom: 1px solid #eee;
+    transition: background 0.3s;
+}
+
+.item:hover {
+    background: #fafafa;
+}
+
+.info h4 {
+    margin-bottom: 5px;
+}
+
+.qty {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-left: auto;
+}
+
+.qty button {
+    border: none;
+    background: #eee;
+    padding: 5px 10px;
+    cursor: pointer;
+}
+
+.qty button:hover {
+    background: black;
+    color: white;
+}
+
+.delete {
+    cursor: pointer;
+}
+
+/* SUMMARY */
+.summary {
+    background: white;
+    padding: 20px;
+    width: 35%;
+    border-radius: 10px;
+}
+
+.summary p {
+    display: flex;
+    justify-content: space-between;
+    margin: 10px 0;
+}
+
+.discount {
+    color: rgb(133, 9, 9);
+}
+
+.total {
+    font-weight:bolder;
+}
+
+.promo {
+    display: flex;
+    gap: 10px;
+    margin: 15px 0;
+}
+
+.promo input {
+    flex: 1;
+    padding: 10px;
+    border-radius: 20px;
+    border: 1px solid #ccc;
+}
+
+.promo button {
+    padding: 10px 20px;
+    border-radius: 20px;
+    border: none;
+    background: black;
+    color: white;
+    cursor: pointer;
+}
+
+.promo button:hover {
+    background: #333;
+}
+
+.checkout {
+    width: 100%;
+    padding: 15px;
+    border-radius: 30px;
+    border: none;
+    background: rgb(53, 53, 53);
+    color: white;
+    cursor: pointer;
+    font-size: 16px;
+}
+
+.checkout:hover {
+    background: #222;
+}
+
+/* NEWSLETTER */
+.newsletter {
+    background: black;
+    color: white;
+    padding: 40px 60px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-top: 40px;
+    font-family: "integralcf";
+}
+
+.newsletter input {
+    padding: 10px;
+    border-radius: 20px;
+    border: none;
+    width: 250px;
+}
+
+.newsletter button {
+    padding: 10px 20px;
+    border-radius: 20px;
+    border: none;
+    margin-left: 10px;
+    cursor: pointer;
+}
+.newsletter button:hover {
+ color: #ffffff;
+ background-color: #b8b8b8;
+}
+
+/* FOOTER */
+.footer {
+    background: white;
+    padding: 40px 60px;
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+    gap: 30px;
+    font-family: "integralcf";
+}
+
+.footer a {
+    display: block;
+    text-decoration: none;
+    color: gray;
+    margin: 5px 0;
+}
